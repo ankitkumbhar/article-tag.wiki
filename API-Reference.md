@@ -27,3 +27,5 @@ This is used to fetch recent most followed tags:
 curl -i -X GET "localhost:8080/tags/:publication/popular?username=Ankit" \
 -H 'Content-Type':'application/json'
 ```
+
+## Postman collection:
